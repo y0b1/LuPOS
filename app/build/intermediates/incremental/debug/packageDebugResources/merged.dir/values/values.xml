@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LuPOS</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="employees">Employees</string>
+    <string name="inventory">Inventory</string>
+    <string name="pos">Point of Sale</string>
+    <string name="reports">Reports</string>
+    <string name="settings">Settings</string>
+    <string name="shifts">Shifts</string>
+    <style name="Theme.LuPOS" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
